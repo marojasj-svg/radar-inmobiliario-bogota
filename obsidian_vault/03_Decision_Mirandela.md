@@ -1,16 +1,16 @@
 ---
 tipo: ficha-de-decision-inmobiliaria
 zona: mirandela
-fecha_corte: 2026-11-27
+fecha_corte: 2026-11-30
 fecha_objetivo_publicacion: 2027-02-27
 estado_captura: sin_datos_confiables
-comparables_directos: 0
-mediana_comparable_m2: 0
+comparables_directos: 10
+mediana_comparable_m2: 5432098
 ---
 
 # Decisión de venta — Mirandela
 
-**Horizonte inicial:** 2027-02-27 (92 días desde el corte 2026-11-27).
+**Horizonte inicial:** 2027-02-27 (89 días desde el corte 2026-11-30).
 
 ## Perfil del apartamento
 
@@ -24,7 +24,7 @@ mediana_comparable_m2: 0
 
 ## Calidad y vigencia de la información
 
-**Calidad del corte 2026-11-27:** ningún portal entregó datos confiables. Se muestran solo los últimos comparables históricos validados; última captura confiable: 2026-11-27 (FincaRaíz).
+**Calidad del corte 2026-11-30:** ningún portal entregó datos confiables. Se muestran solo los últimos comparables históricos validados; última captura confiable: 2026-11-30 (FincaRaíz).
 
 Últimos comparables validados conocidos (pueden haber cambiado o salido). El DOM se cuenta desde la primera detección del radar y no equivale necesariamente a la publicación original. Las desapariciones no confirman una venta.
 
@@ -34,13 +34,22 @@ Criterios: misma cantidad de habitaciones y baños; área dentro de ±15% del ap
 
 | ID | Portal | Barrio | Área m² | Hab./baños | Parqueaderos | Precio publicado | Precio/m² | Días desde última detección |
 |---|---|---|---:|---:|---:|---:|---:|---:|
-| Sin comparables que cumplan los criterios | - | - | - | - | - | - | - | - |
+| [MC-18457-M7103185](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-mirandela-3-habitaciones-2-banos-1-garajes/18457-M7103185) | Metrocuadrado | Mirandela | 78.0 | 3 / 2 | 1 | $ 390.000.000 | $ 5.000.000 | 0 |
+| [MC-20610-M7086459](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-asd-3-habitaciones-2-banos-1-garajes/20610-M7086459) | Metrocuadrado | Mirandela | 80.0 | 3 / 2 | 1 | $ 450.000.000 | $ 5.625.000 | 0 |
+| [MC-2671-M7248495](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-suba-3-habitaciones-2-banos-1-garajes/2671-M7248495) | Metrocuadrado | Mirandela | 76.4 | 3 / 2 | 1 | $ 375.000.000 | $ 4.910.948 | 0 |
+| [MC-874-M7256547](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-guacani-3-habitaciones-2-banos-1-garajes/874-M7256547) | Metrocuadrado | Mirandela | 81.0 | 3 / 2 | 1 | $ 440.000.000 | $ 5.432.098 | 0 |
+| [MC-20706-M7234243](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-guacani-3-habitaciones-2-banos-1-garajes/20706-M7234243) | Metrocuadrado | Mirandela | 81.0 | 3 / 2 | 1 | $ 440.000.000 | $ 5.432.098 | 0 |
+| [MC-20842-M7235158](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-san-jose-de-bavaria-3-habitaciones-2-banos-1-garajes/20842-M7235158) | Metrocuadrado | Mirandela | 81.0 | 3 / 2 | 1 | $ 440.000.000 | $ 5.432.098 | 0 |
+| [MC-16288-M6391113](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-mirandela-3-habitaciones-2-banos-1-garajes/16288-M6391113) | Metrocuadrado | Mirandela | 75.0 | 3 / 2 | 1 | $ 430.000.000 | $ 5.733.333 | 0 |
+| [MC-2974-M7226855](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-mirandela-3-habitaciones-2-banos-1-garajes/2974-M7226855) | Metrocuadrado | Mirandela | 72.9 | 3 / 2 | 1 | $ 607.000.000 | $ 8.325.332 | 0 |
+| [MC-44-M6176039](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-cr-quintas-de-san-pedro-et-iv-3-habitaciones-2-banos-2-garajes/44-M6176039) | Metrocuadrado | Mirandela | 70.0 | 3 / 2 | 2 | $ 340.000.000 | $ 4.857.142 | 0 |
+| [MC-14836-M7102011](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-mirandela-3-habitaciones-2-banos-2-garajes/14836-M7102011) | Metrocuadrado | Mirandela | 90.0 | 3 / 2 | 2 | $ 485.000.000 | $ 5.388.888 | 0 |
 
 ## Referencia de precio
 
-- **Comparables directos disponibles:** 0.
-- **Mediana observada de anuncios comparables:** $ 0 COP/m².
-- **Valor mecánico por área propia:** $ 0 COP; sirve como referencia estadística, no como avalúo.
+- **Comparables directos disponibles:** 10.
+- **Mediana observada de anuncios comparables:** $ 5.432.098 COP/m².
+- **Valor mecánico por área propia:** $ 427.343.150 COP; sirve como referencia estadística, no como avalúo.
 - **Precio recomendado:** pendiente. No hay captura confiable actual; no usar el histórico como si fuera oferta vigente.
 
 ## Evolución del mercado por corte

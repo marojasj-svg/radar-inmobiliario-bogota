@@ -1,6 +1,6 @@
 ---
 tipo: radar-portafolio
-fecha_actualizacion: 2026-11-27
+fecha_actualizacion: 2026-11-30
 zonas: 3
 ---
 
@@ -8,9 +8,9 @@ zonas: 3
 
 | Zona | Estado del polígono | Captura | Oferta activa válida | Posibles ventas acumuladas | Tasa de absorción | DOM promedio de salida | Mediana activa COP/m² | Mediana cierre estimado (-5%) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Rincón | calibrado | parcial | 61 | 6 | 1.1% | 0.8333333333333334 días | $ 5.735.294 | $ 5.389.660 |
-| Mirandela | aproximado_v1 | parcial | 14 | 8 | 6.02% | 0 días | $ 5.107.626 | $ 4.845.000 |
-| Salitre | aproximado_v1 | sin_datos_confiables | 1 | 0 | 0.0% | 0 días | $ 6.321.839 | $ 0 |
+| Rincón | calibrado | sin_datos_confiables | 137 | 2 | 0.29% | 0.5 días | $ 5.373.134 | $ 6.502.976 |
+| Mirandela | aproximado_v1 | parcial | 30 | 6 | 2.6% | 0 días | $ 5.103.980 | $ 5.258.734 |
+| Salitre | aproximado_v1 | sin_datos_confiables | 4 | 0 | 0.0% | 0 días | $ 6.613.860 | $ 0 |
 
 ## Fichas de decisión de venta
 

@@ -16,13 +16,13 @@
     "validado_poligono": true,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pablo-vi-norte-bogota/194079906",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 550000000,
     "precio_actual": 550000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
-    "estado": "activo_nuevo",
+    "dias_en_mercado": 3,
+    "estado": "activo",
     "activo_en_corte": true,
     "historial_precios": [
       {
@@ -59,12 +59,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194535631",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 580000000,
     "precio_actual": 580000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -102,12 +102,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194418977",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 508657500,
     "precio_actual": 508657500,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -145,12 +145,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-occidental-bogota/193936591",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1300000000,
     "precio_actual": 1300000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -188,12 +188,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-occidental-bogota/194268561",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 950000000,
     "precio_actual": 950000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -231,12 +231,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194288419",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 775000000,
     "precio_actual": 775000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -317,12 +317,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194146005",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 740000000,
     "precio_actual": 740000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -360,12 +360,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194120315",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1150000000,
     "precio_actual": 1150000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -403,12 +403,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194632026",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 210000000,
     "precio_actual": 210000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -446,12 +446,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194099731",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 785000000,
     "precio_actual": 785000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -489,12 +489,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-occidental-bogota/191949710",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 850000000,
     "precio_actual": 850000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -532,12 +532,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-occidental-bogota/194471415",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 650000000,
     "precio_actual": 650000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -575,12 +575,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194058823",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 2210000900,
     "precio_actual": 2210000900,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -618,12 +618,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194342098",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1300000000,
     "precio_actual": 1300000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -661,12 +661,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194332308",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 730000000,
     "precio_actual": 730000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -704,12 +704,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esperanza-norte-bogota/192844816",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1580000000,
     "precio_actual": 1580000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -747,12 +747,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194497376",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 790000000,
     "precio_actual": 790000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -790,12 +790,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-bogota/193505723",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 840000000,
     "precio_actual": 840000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -833,12 +833,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194124039",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 519000000,
     "precio_actual": 519000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -876,12 +876,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-bogota/194004403",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1550000000,
     "precio_actual": 1550000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -919,12 +919,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194637053",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 330000000,
     "precio_actual": 330000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -962,12 +962,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194485782",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 639000000,
     "precio_actual": 639000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1005,12 +1005,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194466146",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 508657500,
     "precio_actual": 508657500,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1091,12 +1091,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194317450",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 2000000000,
     "precio_actual": 2000000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1134,12 +1134,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/193766990",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 670000000,
     "precio_actual": 670000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1177,12 +1177,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194385963",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1980000000,
     "precio_actual": 1980000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1220,12 +1220,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-occidental-bogota/193878189",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1600000000,
     "precio_actual": 1600000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1263,12 +1263,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/193616977",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 620000000,
     "precio_actual": 620000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1306,12 +1306,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/193993991",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1712000000,
     "precio_actual": 1712000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1349,12 +1349,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/10912332",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 700000000,
     "precio_actual": 700000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1392,12 +1392,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-tarragona-del-salitre-et-ii-bogota/193979145",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 508657500,
     "precio_actual": 508657500,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1435,12 +1435,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/193187492",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 770000000,
     "precio_actual": 770000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1478,12 +1478,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-bogota/193170258",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 4050000000,
     "precio_actual": 4050000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1521,12 +1521,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-ciudad-salitre-bogota/194245158",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 2495000000,
     "precio_actual": 2495000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1564,12 +1564,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-balcones-del-salitre-bogota/194271259",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 900000000,
     "precio_actual": 900000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1607,12 +1607,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-fontibon-bogota/194336671",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 730000000,
     "precio_actual": 730000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1650,12 +1650,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rafael-nunez-bogota/194118780",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 870000000,
     "precio_actual": 870000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1693,12 +1693,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194458773",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1200000000,
     "precio_actual": 1200000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1736,12 +1736,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esmeralda-bogota/194375565",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 870000000,
     "precio_actual": 870000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1779,12 +1779,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esmeralda-bogota/194294208",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 230000000,
     "precio_actual": 230000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1822,12 +1822,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esmeralda-bogota/193577077",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 870000000,
     "precio_actual": 870000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1865,12 +1865,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-la-esmeralda-bogota/194294330",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 260000000,
     "precio_actual": 260000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1908,12 +1908,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-nicolas-de-federman-bogota/193635013",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 1853000000,
     "precio_actual": 1853000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1951,12 +1951,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/194632966",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 455000000,
     "precio_actual": 455000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -1994,12 +1994,12 @@
     "validado_poligono": false,
     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-teusaquillo-bogota/193861072",
     "fecha_primera_deteccion": "2026-11-27",
-    "fecha_ultima_deteccion": "2026-11-27",
+    "fecha_ultima_deteccion": "2026-11-30",
     "fecha_salida": null,
     "precio_inicial": 700000000,
     "precio_actual": 700000000,
     "variacion_pct": 0.0,
-    "dias_en_mercado": 0,
+    "dias_en_mercado": 3,
     "estado": "revisar_atipico",
     "activo_en_corte": true,
     "historial_precios": [
@@ -2016,6 +2016,3594 @@
       "coordenadas": [
         4.6423,
         -74.0907
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Fincaraiz",
+    "zona": "salitre",
+    "id_inmueble": "FR-194668612",
+    "titulo": "Apartamento en Venta en Modelia, Bogotá",
+    "barrio": "Salitre",
+    "precio": 425000000,
+    "area_m2": 56.0,
+    "precio_m2": 7589285,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": 4.6637059,
+    "lon": -74.1146364,
+    "validado_poligono": false,
+    "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-modelia-bogota/194668612",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 425000000,
+    "precio_actual": 425000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 425000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 56.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6637,
+        -74.1146
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Fincaraiz",
+    "zona": "salitre",
+    "id_inmueble": "FR-194675890",
+    "titulo": "Apartamento en Venta en Rafael nunez, Bogotá",
+    "barrio": "Salitre",
+    "precio": 640000000,
+    "area_m2": 75.0,
+    "precio_m2": 8533333,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 0,
+    "lat": 4.642962,
+    "lon": -74.089158,
+    "validado_poligono": false,
+    "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-rafael-nunez-bogota/194675890",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 640000000,
+    "precio_actual": 640000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 640000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 75.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": [
+        4.643,
+        -74.0892
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-3147-M5561765",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1500000000,
+    "area_m2": 235.0,
+    "precio_m2": 6382978,
+    "habitaciones": 5,
+    "banos": 5,
+    "parqueaderos": 2,
+    "lat": 4.6495004,
+    "lon": -74.08449,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-5-habitaciones-5-banos-2-garajes/3147-M5561765",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1500000000,
+    "precio_actual": 1500000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1500000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 235.0,
+      "habitaciones": 5,
+      "banos": 5,
+      "coordenadas": [
+        4.6495,
+        -74.0845
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10119-M6652843",
+    "titulo": "Apartamento en Venta, Paulo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 785000000,
+    "area_m2": 141.0,
+    "precio_m2": 5567375,
+    "habitaciones": 5,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.64979,
+    "lon": -74.08587,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-5-habitaciones-2-banos-2-garajes/10119-M6652843",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 785000000,
+    "precio_actual": 785000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 785000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 141.0,
+      "habitaciones": 5,
+      "banos": 2,
+      "coordenadas": [
+        4.6498,
+        -74.0859
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-164-M6628622",
+    "titulo": "Apartamento en Venta, Pablo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 550000000,
+    "area_m2": 88.0,
+    "precio_m2": 6251420,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": 4.65193,
+    "lon": -74.09224,
+    "validado_poligono": true,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-4-habitaciones-2-banos/164-M6628622",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 550000000,
+    "precio_actual": 550000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "activo_nuevo",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 550000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 88.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6519,
+        -74.0922
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-633-M6512797",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1245000000,
+    "area_m2": 132.0,
+    "precio_m2": 9431818,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.64963,
+    "lon": -74.08484,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-2-garajes/633-M6512797",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1245000000,
+    "precio_actual": 1245000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1245000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 132.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6496,
+        -74.0848
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-633-M6751345",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1117000000,
+    "area_m2": 90.0,
+    "precio_m2": 12411111,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.64986,
+    "lon": -74.08498,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-2-garajes/633-M6751345",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1117000000,
+    "precio_actual": 1117000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1117000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 90.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6499,
+        -74.085
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2751-M5592602",
+    "titulo": "Apartamento en Venta, El Pencil Barrio El Salitre, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 680000000,
+    "area_m2": 150.0,
+    "precio_m2": 4533333,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 3,
+    "lat": 4.65431,
+    "lon": -74.09785,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-salitre-4-habitaciones-3-banos-3-garajes/2751-M5592602",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 680000000,
+    "precio_actual": 680000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 680000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 150.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": [
+        4.6543,
+        -74.0978
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-17750-M6828093",
+    "titulo": "Apartamento en Venta, Teusaquillo, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1390000000,
+    "area_m2": 125.0,
+    "precio_m2": 11120000,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.6496673,
+    "lon": -74.08483,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-teusaquillo-3-habitaciones-3-banos-1-garajes/17750-M6828093",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1390000000,
+    "precio_actual": 1390000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1390000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 125.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6497,
+        -74.0848
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-359-M7193279",
+    "titulo": "Apartamento en Venta, Teusaquillo Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 750000000,
+    "area_m2": 106.0,
+    "precio_m2": 7075471,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.647258,
+    "lon": -74.08509,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-teusaquillo-nicolas-de-federman-3-habitaciones-2-banos-1-garajes/359-M7193279",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 750000000,
+    "precio_actual": 750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 106.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6473,
+        -74.0851
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-175-M6630427",
+    "titulo": "Apartamento en Venta, Nicolas De Ferderman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 770000000,
+    "area_m2": 117.7,
+    "precio_m2": 6542611,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.65264,
+    "lon": -74.0834,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-ferderman-3-habitaciones-2-banos-1-garajes/175-M6630427",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 770000000,
+    "precio_actual": 770000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 770000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 117.7,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6526,
+        -74.0834
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-409-M6143194",
+    "titulo": "Apartamento en Venta, PAULO VI I ETAPA, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 685000000,
+    "area_m2": 113.0,
+    "precio_m2": 6061946,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.651735,
+    "lon": -74.08649,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos-1-garajes/409-M6143194",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 685000000,
+    "precio_actual": 685000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 685000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 113.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6517,
+        -74.0865
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-183-M7252637",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 990000000,
+    "area_m2": 117.0,
+    "precio_m2": 8461538,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.65264,
+    "lon": -74.0834,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-4-habitaciones-3-banos-2-garajes/183-M7252637",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 990000000,
+    "precio_actual": 990000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 990000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 117.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": [
+        4.6526,
+        -74.0834
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-304-M7098099",
+    "titulo": "Apartamento en Venta, Paulo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 620000000,
+    "area_m2": 112.9,
+    "precio_m2": 5492071,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": 4.65076,
+    "lon": -74.08729,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos/304-M7098099",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 620000000,
+    "precio_actual": 620000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 620000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 112.9,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6508,
+        -74.0873
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2379-M6098419",
+    "titulo": "Apartamento en Venta, Nicolas De Ferman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1752500000,
+    "area_m2": 199.0,
+    "precio_m2": 8806532,
+    "habitaciones": 4,
+    "banos": 5,
+    "parqueaderos": 3,
+    "lat": 4.64853,
+    "lon": -74.0854,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-ferman-4-habitaciones-5-banos-3-garajes/2379-M6098419",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1752500000,
+    "precio_actual": 1752500000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1752500000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 199.0,
+      "habitaciones": 4,
+      "banos": 5,
+      "coordenadas": [
+        4.6485,
+        -74.0854
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-16568-M6804020",
+    "titulo": "Apartamento en Venta, BALCONES DE PABLO VI, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1200000000,
+    "area_m2": 145.0,
+    "precio_m2": 8275862,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6500263,
+    "lon": -74.08931,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-3-habitaciones-2-banos-2-garajes/16568-M6804020",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1200000000,
+    "precio_actual": 1200000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1200000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 145.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.65,
+        -74.0893
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-21762-M6350846",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1120000000,
+    "area_m2": 134.0,
+    "precio_m2": 8358208,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.65064,
+    "lon": -74.08313,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-1-garajes/21762-M6350846",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1120000000,
+    "precio_actual": 1120000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1120000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 134.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6506,
+        -74.0831
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-13436-M7148749",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 750000000,
+    "area_m2": 106.0,
+    "precio_m2": 7075471,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6470914,
+    "lon": -74.08548,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-1-garajes/13436-M7148749",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 750000000,
+    "precio_actual": 750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 106.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6471,
+        -74.0855
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-243-M7245243",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 990000000,
+    "area_m2": 135.0,
+    "precio_m2": 7333333,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.652639,
+    "lon": -74.0834,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-4-habitaciones-3-banos-2-garajes/243-M7245243",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 990000000,
+    "precio_actual": 990000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 990000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 135.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": [
+        4.6526,
+        -74.0834
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-603-M6625735",
+    "titulo": "Apartamento en Venta, Quirinal, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 550000000,
+    "area_m2": 88.0,
+    "precio_m2": 6250000,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": 4.65336,
+    "lon": -74.08789,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-quirinal-4-habitaciones-2-banos/603-M6625735",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 550000000,
+    "precio_actual": 550000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 550000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 88.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6534,
+        -74.0879
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-20706-M7262198",
+    "titulo": "Apartamento en Venta, Armenia, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 370000000,
+    "area_m2": 27.0,
+    "precio_m2": 13703703,
+    "habitaciones": 1,
+    "banos": 1,
+    "parqueaderos": 0,
+    "lat": 4.645723,
+    "lon": -74.08836,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-armenia-1-habitaciones-1-banos/20706-M7262198",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 370000000,
+    "precio_actual": 370000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 370000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 27.0,
+      "habitaciones": 1,
+      "banos": 1,
+      "coordenadas": [
+        4.6457,
+        -74.0884
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-633-M6434254",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1333967590,
+    "area_m2": 140.0,
+    "precio_m2": 9528339,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.64969,
+    "lon": -74.0849,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-2-garajes/633-M6434254",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1333967590,
+    "precio_actual": 1333967590,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1333967590
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 140.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6497,
+        -74.0849
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10119-M6861705",
+    "titulo": "Apartamento en Venta, Pablo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 680000000,
+    "area_m2": 123.5,
+    "precio_m2": 5503844,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.64979,
+    "lon": -74.08587,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-3-habitaciones-2-banos-1-garajes/10119-M6861705",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 680000000,
+    "precio_actual": 680000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 680000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 123.5,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6498,
+        -74.0859
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-20859-M6025202",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1150000000,
+    "area_m2": 178.0,
+    "precio_m2": 6460674,
+    "habitaciones": 4,
+    "banos": 4,
+    "parqueaderos": 4,
+    "lat": 4.65274,
+    "lon": -74.08277,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-4-habitaciones-4-banos-4-garajes/20859-M6025202",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1150000000,
+    "precio_actual": 1150000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1150000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 178.0,
+      "habitaciones": 4,
+      "banos": 4,
+      "coordenadas": [
+        4.6527,
+        -74.0828
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-3147-M6795952",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 900000000,
+    "area_m2": 110.0,
+    "precio_m2": 8181818,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6491246,
+    "lon": -74.083984,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-2-garajes/3147-M6795952",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 900000000,
+    "precio_actual": 900000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 900000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 110.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6491,
+        -74.084
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2993-M7048391",
+    "titulo": "Apartamento en Venta, PAULO VI I ETAPA, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1199000000,
+    "area_m2": 126.0,
+    "precio_m2": 9515873,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.648028,
+    "lon": -74.08648,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-3-habitaciones-3-banos-1-garajes/2993-M7048391",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1199000000,
+    "precio_actual": 1199000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1199000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 126.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.648,
+        -74.0865
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-17743-M6965945",
+    "titulo": "Apartamento en Venta, EL QUIRINAL, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1100000000,
+    "area_m2": 114.0,
+    "precio_m2": 9649122,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.6529675,
+    "lon": -74.087364,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-norte-3-habitaciones-3-banos-2-garajes/17743-M6965945",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1100000000,
+    "precio_actual": 1100000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1100000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 114.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.653,
+        -74.0874
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19711-M6696707",
+    "titulo": "Apartamento en Venta, San Antonio Norte, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 444811759,
+    "area_m2": 66.3,
+    "precio_m2": 6708064,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6538634,
+    "lon": -74.088615,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-san-antonio-norte-3-habitaciones-2-banos-1-garajes/19711-M6696707",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 444811759,
+    "precio_actual": 444811759,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 444811759
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 66.3,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6539,
+        -74.0886
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-409-M2376528",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 800000000,
+    "area_m2": 130.0,
+    "precio_m2": 6153846,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.652487,
+    "lon": -74.08314,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-2-banos-1-garajes/409-M2376528",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 800000000,
+    "precio_actual": 800000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 800000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 130.0,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": [
+        4.6525,
+        -74.0831
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-23234-M6959669",
+    "titulo": "Apartamento en Venta, PAULO VI, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 730000000,
+    "area_m2": 142.0,
+    "precio_m2": 5140845,
+    "habitaciones": 5,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.650428,
+    "lon": -74.08549,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-5-habitaciones-2-banos-1-garajes/23234-M6959669",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 730000000,
+    "precio_actual": 730000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 730000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 142.0,
+      "habitaciones": 5,
+      "banos": 2,
+      "coordenadas": [
+        4.6504,
+        -74.0855
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-320-M6791211",
+    "titulo": "Apartamento en Venta, PAULO VI I ETAPA, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 680000000,
+    "area_m2": 124.0,
+    "precio_m2": 5483870,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.64979,
+    "lon": -74.08587,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-3-habitaciones-2-banos-1-garajes/320-M6791211",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 680000000,
+    "precio_actual": 680000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 680000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 124.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6498,
+        -74.0859
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19936-M5752473",
+    "titulo": "Apartamento en Venta, Salitre Greco, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 559000000,
+    "area_m2": 60.8,
+    "precio_m2": 9189544,
+    "habitaciones": 1,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6549797,
+    "lon": -74.09851,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-salitre-1-habitaciones-2-banos-1-garajes/19936-M5752473",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 559000000,
+    "precio_actual": 559000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 559000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 60.8,
+      "habitaciones": 1,
+      "banos": 2,
+      "coordenadas": [
+        4.655,
+        -74.0985
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-14953-M7264100",
+    "titulo": "Apartamento en Venta, Salitre, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 550000000,
+    "area_m2": 78.0,
+    "precio_m2": 7051282,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.655472,
+    "lon": -74.09841,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-salitre-3-habitaciones-2-banos-1-garajes/14953-M7264100",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 550000000,
+    "precio_actual": 550000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 550000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 78.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6555,
+        -74.0984
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-16613-M6899260",
+    "titulo": "Apartamento en Venta, CHICO SAN PATRICIO, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 800000000,
+    "area_m2": 92.0,
+    "precio_m2": 8695652,
+    "habitaciones": 2,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.652971,
+    "lon": -74.08287,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-3-banos-1-garajes/16613-M6899260",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 800000000,
+    "precio_actual": 800000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 800000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 92.0,
+      "habitaciones": 2,
+      "banos": 3,
+      "coordenadas": [
+        4.653,
+        -74.0829
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-17750-M6843786",
+    "titulo": "Apartamento en Venta, Chapinero, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 985000000,
+    "area_m2": 90.0,
+    "precio_m2": 10944444,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": 4.6496673,
+    "lon": -74.08483,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-chapinero-3-habitaciones-2-banos/17750-M6843786",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 985000000,
+    "precio_actual": 985000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 985000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 90.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6497,
+        -74.0848
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-12496-M3235327",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 810000000,
+    "area_m2": 106.0,
+    "precio_m2": 7641509,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6515512,
+    "lon": -74.08466,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-2-garajes/12496-M3235327",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 810000000,
+    "precio_actual": 810000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 810000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 106.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6516,
+        -74.0847
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19711-M6696924",
+    "titulo": "Apartamento en Venta, San Antonio Norte, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 460409785,
+    "area_m2": 66.3,
+    "precio_m2": 6943293,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6538634,
+    "lon": -74.088615,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-san-antonio-norte-3-habitaciones-2-banos-1-garajes/19711-M6696924",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 460409785,
+    "precio_actual": 460409785,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 460409785
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 66.3,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6539,
+        -74.0886
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-23234-M6972403",
+    "titulo": "Apartamento en Venta, PAULO VI, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 785000000,
+    "area_m2": 141.0,
+    "precio_m2": 5567375,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.650214,
+    "lon": -74.08545,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos-1-garajes/23234-M6972403",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 785000000,
+    "precio_actual": 785000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 785000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 141.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6502,
+        -74.0854
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-17654-M6999181",
+    "titulo": "Apartamento en Venta, Chico Norte, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 650000000,
+    "area_m2": 37.0,
+    "precio_m2": 17567567,
+    "habitaciones": 1,
+    "banos": 1,
+    "parqueaderos": 1,
+    "lat": 4.646835,
+    "lon": -74.09626,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-chico-norte-1-habitaciones-1-banos-1-garajes/17654-M6999181",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 650000000,
+    "precio_actual": 650000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 650000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 37.0,
+      "habitaciones": 1,
+      "banos": 1,
+      "coordenadas": [
+        4.6468,
+        -74.0963
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-16497-M7057279",
+    "titulo": "Apartamento en Venta, PAULO VI, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 740000000,
+    "area_m2": 116.0,
+    "precio_m2": 6379310,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.651361,
+    "lon": -74.08737,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos-1-garajes/16497-M7057279",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 740000000,
+    "precio_actual": 740000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 740000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 116.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6514,
+        -74.0874
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2214-M6596705",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 465000000,
+    "area_m2": 82.0,
+    "precio_m2": 5670731,
+    "habitaciones": 2,
+    "banos": 1,
+    "parqueaderos": 0,
+    "lat": 4.649125,
+    "lon": -74.083984,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-1-banos/2214-M6596705",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 465000000,
+    "precio_actual": 465000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 465000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 82.0,
+      "habitaciones": 2,
+      "banos": 1,
+      "coordenadas": [
+        4.6491,
+        -74.084
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-393-M5979565",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 800000000,
+    "area_m2": 105.2,
+    "precio_m2": 7603117,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.65116,
+    "lon": -74.08422,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-2-banos-1-garajes/393-M5979565",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 800000000,
+    "precio_actual": 800000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 800000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 105.2,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": [
+        4.6512,
+        -74.0842
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-4698-M6231766",
+    "titulo": "Apartamento en Venta, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 873630000,
+    "area_m2": 102.8,
+    "precio_m2": 8500000,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.649776,
+    "lon": -74.08493,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-1-garajes/4698-M6231766",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 873630000,
+    "precio_actual": 873630000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 873630000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 102.8,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6498,
+        -74.0849
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-23234-M7198887",
+    "titulo": "Apartamento en Venta, EL QUIRINAL, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 670000000,
+    "area_m2": 113.5,
+    "precio_m2": 5902043,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.653123,
+    "lon": -74.0845,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-norte-4-habitaciones-2-banos-1-garajes/23234-M7198887",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 670000000,
+    "precio_actual": 670000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 670000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 113.5,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6531,
+        -74.0845
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-11813-M7253355",
+    "titulo": "Apartamento en Venta, Teusaquillo, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 990000000,
+    "area_m2": 160.0,
+    "precio_m2": 6187500,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.6525936,
+    "lon": -74.08326,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-teusaquillo-4-habitaciones-3-banos-2-garajes/11813-M7253355",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 990000000,
+    "precio_actual": 990000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 990000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 160.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": [
+        4.6526,
+        -74.0833
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-699-M7215330",
+    "titulo": "Apartamento en Venta, PABLO VI Teusaquillo, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 700000000,
+    "area_m2": 142.0,
+    "precio_m2": 4929577,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.6504846,
+    "lon": -74.08529,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-3-habitaciones-3-banos-1-garajes/699-M7215330",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 700000000,
+    "precio_actual": 700000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 700000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 142.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6505,
+        -74.0853
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2751-M5599100",
+    "titulo": "Apartamento en Venta, Pablo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 665000000,
+    "area_m2": 123.0,
+    "precio_m2": 5406504,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 0,
+    "lat": 4.64853,
+    "lon": -74.08654,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-3-habitaciones-3-banos/2751-M5599100",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 665000000,
+    "precio_actual": 665000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 665000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 123.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6485,
+        -74.0865
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2751-M5768404",
+    "titulo": "Apartamento en Venta, Pablo Vi, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 665000000,
+    "area_m2": 123.0,
+    "precio_m2": 5406504,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 0,
+    "lat": 4.64853,
+    "lon": -74.08654,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-3-habitaciones-3-banos/2751-M5768404",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 665000000,
+    "precio_actual": 665000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 665000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 123.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6485,
+        -74.0865
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-848-M2476562",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1750000000,
+    "area_m2": 241.0,
+    "precio_m2": 7261410,
+    "habitaciones": 3,
+    "banos": 4,
+    "parqueaderos": 4,
+    "lat": 4.6506124,
+    "lon": -74.084206,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-4-banos-4-garajes/848-M2476562",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1750000000,
+    "precio_actual": 1750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 241.0,
+      "habitaciones": 3,
+      "banos": 4,
+      "coordenadas": [
+        4.6506,
+        -74.0842
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-20033-M6488742",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 745000000,
+    "area_m2": 80.0,
+    "precio_m2": 9312500,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6479845,
+    "lon": -74.08522,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-2-garajes/20033-M6488742",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 745000000,
+    "precio_actual": 745000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 745000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 80.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.648,
+        -74.0852
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-24645-M7251101",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 700000000,
+    "area_m2": 94.0,
+    "precio_m2": 7446808,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6491246,
+    "lon": -74.083984,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-1-garajes/24645-M7251101",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 700000000,
+    "precio_actual": 700000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 700000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 94.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6491,
+        -74.084
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-5506-M7177257",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 695000000,
+    "area_m2": 72.0,
+    "precio_m2": 9652777,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6492248,
+    "lon": -74.08506,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-2-banos-2-garajes/5506-M7177257",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 695000000,
+    "precio_actual": 695000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 695000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 72.0,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": [
+        4.6492,
+        -74.0851
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-13436-M7114010",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 750000000,
+    "area_m2": 106.0,
+    "precio_m2": 7075471,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.647258,
+    "lon": -74.08509,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-1-garajes/13436-M7114010",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 750000000,
+    "precio_actual": 750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 106.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6473,
+        -74.0851
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-368-M6132196",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1750000000,
+    "area_m2": 199.2,
+    "precio_m2": 8786905,
+    "habitaciones": 4,
+    "banos": 5,
+    "parqueaderos": 3,
+    "lat": 4.6480093,
+    "lon": -74.08548,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-4-habitaciones-5-banos-3-garajes/368-M6132196",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1750000000,
+    "precio_actual": 1750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 199.2,
+      "habitaciones": 4,
+      "banos": 5,
+      "coordenadas": [
+        4.648,
+        -74.0855
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-12496-M4653441",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 410000000,
+    "area_m2": 49.0,
+    "precio_m2": 8367346,
+    "habitaciones": 1,
+    "banos": 1,
+    "parqueaderos": 1,
+    "lat": 4.650864,
+    "lon": -74.08348,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-1-habitaciones-1-banos-1-garajes/12496-M4653441",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 410000000,
+    "precio_actual": 410000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 410000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 49.0,
+      "habitaciones": 1,
+      "banos": 1,
+      "coordenadas": [
+        4.6509,
+        -74.0835
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10139-M5980930",
+    "titulo": "Apartamento en Venta, El Chico, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1600000000,
+    "area_m2": 226.0,
+    "precio_m2": 7079646,
+    "habitaciones": 3,
+    "banos": 4,
+    "parqueaderos": 4,
+    "lat": 4.653384,
+    "lon": -74.08363,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-chico-3-habitaciones-4-banos-4-garajes/10139-M5980930",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1600000000,
+    "precio_actual": 1600000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1600000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 226.0,
+      "habitaciones": 3,
+      "banos": 4,
+      "coordenadas": [
+        4.6534,
+        -74.0836
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-20674-M6873688",
+    "titulo": "Apartamento en Venta, SALITRE GRECO, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1300000000,
+    "area_m2": 250.0,
+    "precio_m2": 5200000,
+    "habitaciones": 4,
+    "banos": 4,
+    "parqueaderos": 3,
+    "lat": 4.653839,
+    "lon": -74.09961,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-salitre-4-habitaciones-4-banos-3-garajes/20674-M6873688",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1300000000,
+    "precio_actual": 1300000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1300000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 250.0,
+      "habitaciones": 4,
+      "banos": 4,
+      "coordenadas": [
+        4.6538,
+        -74.0996
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19936-M5752647",
+    "titulo": "Apartamento en Venta, Salitre Greco, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 847000000,
+    "area_m2": 95.2,
+    "precio_m2": 8898928,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6549797,
+    "lon": -74.09851,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-salitre-3-habitaciones-2-banos-1-garajes/19936-M5752647",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 847000000,
+    "precio_actual": 847000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 847000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 95.2,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.655,
+        -74.0985
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10139-M5977485",
+    "titulo": "Apartamento en Venta, Rincon Del Chico, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 2726000000,
+    "area_m2": 272.0,
+    "precio_m2": 10022058,
+    "habitaciones": 3,
+    "banos": 5,
+    "parqueaderos": 4,
+    "lat": 4.653384,
+    "lon": -74.08363,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-rincon-del-chico-3-habitaciones-5-banos-4-garajes/10139-M5977485",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 2726000000,
+    "precio_actual": 2726000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 2726000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 272.0,
+      "habitaciones": 3,
+      "banos": 5,
+      "coordenadas": [
+        4.6534,
+        -74.0836
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-20842-M7166122",
+    "titulo": "Apartamento en Venta, Teusaquillo, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 315000000,
+    "area_m2": 44.0,
+    "precio_m2": 7159090,
+    "habitaciones": 1,
+    "banos": 1,
+    "parqueaderos": 0,
+    "lat": 4.648186,
+    "lon": -74.09116,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-teusaquillo-1-habitaciones-1-banos/20842-M7166122",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 315000000,
+    "precio_actual": 315000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 315000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 44.0,
+      "habitaciones": 1,
+      "banos": 1,
+      "coordenadas": [
+        4.6482,
+        -74.0912
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-13436-M7235243",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 750000000,
+    "area_m2": 106.0,
+    "precio_m2": 7075471,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.647461,
+    "lon": -74.08509,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-conquistadores-3-habitaciones-2-banos-1-garajes/13436-M7235243",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 750000000,
+    "precio_actual": 750000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 750000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 106.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6475,
+        -74.0851
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-5506-M6579587",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 1853000000,
+    "area_m2": 220.0,
+    "precio_m2": 8422727,
+    "habitaciones": 4,
+    "banos": 4,
+    "parqueaderos": 4,
+    "lat": 4.64768,
+    "lon": -74.085724,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-4-habitaciones-4-banos-4-garajes/5506-M6579587",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 1853000000,
+    "precio_actual": 1853000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 1853000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 220.0,
+      "habitaciones": 4,
+      "banos": 4,
+      "coordenadas": [
+        4.6477,
+        -74.0857
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19215-M7045556",
+    "titulo": "Apartamento en Venta, LA FELICIDAD, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 863000000,
+    "area_m2": 108.0,
+    "precio_m2": 7990740,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.654306,
+    "lon": -74.0911,
+    "validado_poligono": true,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-norte-3-habitaciones-3-banos-2-garajes/19215-M7045556",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 863000000,
+    "precio_actual": 863000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "activo_nuevo",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 863000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 108.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6543,
+        -74.0911
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-2993-M6678010",
+    "titulo": "Apartamento en Venta, PAULO VI, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 590000000,
+    "area_m2": 112.0,
+    "precio_m2": 5267857,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.649528,
+    "lon": -74.08676,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos-1-garajes/2993-M6678010",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 590000000,
+    "precio_actual": 590000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 590000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 112.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": [
+        4.6495,
+        -74.0868
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19711-M6379513",
+    "titulo": "Apartamento en Venta, San Antonio Norte, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 504713178,
+    "area_m2": 73.5,
+    "precio_m2": 6867780,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6538634,
+    "lon": -74.088615,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-san-antonio-norte-3-habitaciones-2-banos-1-garajes/19711-M6379513",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 504713178,
+    "precio_actual": 504713178,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 504713178
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 73.5,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6539,
+        -74.0886
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10662-M7242570",
+    "titulo": "Apartamento en Venta, QUINTA PAREDES, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 549000000,
+    "area_m2": 61.0,
+    "precio_m2": 9000000,
+    "habitaciones": 1,
+    "banos": 1,
+    "parqueaderos": 1,
+    "lat": 4.6508846,
+    "lon": -74.09422,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-la-esmeralda-1-habitaciones-1-banos-1-garajes/10662-M7242570",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 549000000,
+    "precio_actual": 549000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 549000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 61.0,
+      "habitaciones": 1,
+      "banos": 1,
+      "coordenadas": [
+        4.6509,
+        -74.0942
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-23234-M6945370",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 900000000,
+    "area_m2": 97.0,
+    "precio_m2": 9278350,
+    "habitaciones": 3,
+    "banos": 3,
+    "parqueaderos": 2,
+    "lat": 4.6526093,
+    "lon": -74.08374,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-3-banos-2-garajes/23234-M6945370",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 900000000,
+    "precio_actual": 900000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 900000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 97.0,
+      "habitaciones": 3,
+      "banos": 3,
+      "coordenadas": [
+        4.6526,
+        -74.0837
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10139-M6087011",
+    "titulo": "Apartamento en Venta, El Chico, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 4300000000,
+    "area_m2": 185.0,
+    "precio_m2": 23243243,
+    "habitaciones": 2,
+    "banos": 3,
+    "parqueaderos": 0,
+    "lat": 4.6533813,
+    "lon": -74.08363,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-chico-2-habitaciones-3-banos/10139-M6087011",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 4300000000,
+    "precio_actual": 4300000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 4300000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 185.0,
+      "habitaciones": 2,
+      "banos": 3,
+      "coordenadas": [
+        4.6534,
+        -74.0836
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10114-M7058008",
+    "titulo": "Apartamento en Venta, SALITRE, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 680000000,
+    "area_m2": 78.0,
+    "precio_m2": 8717948,
+    "habitaciones": 2,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": 4.65971,
+    "lon": -74.0936,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-parque-simon-bolivar-2-habitaciones-3-banos-1-garajes/10114-M7058008",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 680000000,
+    "precio_actual": 680000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 680000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 78.0,
+      "habitaciones": 2,
+      "banos": 3,
+      "coordenadas": [
+        4.6597,
+        -74.0936
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-5506-M6529113",
+    "titulo": "Apartamento en Venta, Hayuelos, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 695000000,
+    "area_m2": 87.0,
+    "precio_m2": 7988505,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.646835,
+    "lon": -74.09626,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-hayuelos-3-habitaciones-2-banos-2-garajes/5506-M6529113",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 695000000,
+    "precio_actual": 695000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 695000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 87.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6468,
+        -74.0963
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-11104-M7217557",
+    "titulo": "Apartamento en Venta, pablo vi teusaquillo, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 587000000,
+    "area_m2": 85.0,
+    "precio_m2": 6905882,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.6524434,
+    "lon": -74.09175,
+    "validado_poligono": true,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-2-habitaciones-2-banos-2-garajes/11104-M7217557",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 587000000,
+    "precio_actual": 587000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "activo_nuevo",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 587000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 85.0,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": [
+        4.6524,
+        -74.0918
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-10139-M5997280",
+    "titulo": "Apartamento en Venta, El Chico, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 4990000000,
+    "area_m2": 345.0,
+    "precio_m2": 14463768,
+    "habitaciones": 3,
+    "banos": 4,
+    "parqueaderos": 4,
+    "lat": 4.6533813,
+    "lon": -74.08363,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-chico-3-habitaciones-4-banos-4-garajes/10139-M5997280",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 4990000000,
+    "precio_actual": 4990000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 4990000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 345.0,
+      "habitaciones": 3,
+      "banos": 4,
+      "coordenadas": [
+        4.6534,
+        -74.0836
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-7234266",
+    "titulo": "Apartamento en Venta, SANCRISTOBAL SUR, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 135000000,
+    "area_m2": 41.2,
+    "precio_m2": 3275109,
+    "habitaciones": 2,
+    "banos": 1,
+    "parqueaderos": 0,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-centro-administrativo-occ.-2-habitaciones-1-banos/MC7234266",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 135000000,
+    "precio_actual": 135000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 135000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 41.2,
+      "habitaciones": 2,
+      "banos": 1,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-19711-M6379517",
+    "titulo": "Apartamento en Venta, San Antonio Norte, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 455402515,
+    "area_m2": 66.3,
+    "precio_m2": 6867780,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6538634,
+    "lon": -74.088615,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-san-antonio-norte-3-habitaciones-2-banos-1-garajes/19711-M6379517",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 455402515,
+    "precio_actual": 455402515,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 455402515
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 66.3,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6539,
+        -74.0886
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-6712852",
+    "titulo": "Apartamento en Venta, BARRIOS UNIDOS   Zona Urbana, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 720000000,
+    "area_m2": 143.0,
+    "precio_m2": 5034965,
+    "habitaciones": 4,
+    "banos": 3,
+    "parqueaderos": 1,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-4-habitaciones-3-banos-1-garajes/MC6712852",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 720000000,
+    "precio_actual": 720000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 720000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 143.0,
+      "habitaciones": 4,
+      "banos": 3,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-24308-M7126185",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 810000000,
+    "area_m2": 97.0,
+    "precio_m2": 8350515,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.651426,
+    "lon": -74.083466,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-1-garajes/24308-M7126185",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 810000000,
+    "precio_actual": 810000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 810000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 97.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6514,
+        -74.0835
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-3229-M6460624",
+    "titulo": "Apartamento en Venta, Quinta Paredes, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 700000000,
+    "area_m2": 79.0,
+    "precio_m2": 8860759,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": 4.6486893,
+    "lon": -74.08514,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-quinta-paredes-3-habitaciones-2-banos-1-garajes/3229-M6460624",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 700000000,
+    "precio_actual": 700000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 700000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 79.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6487,
+        -74.0851
+      ]
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-7222695",
+    "titulo": "Apartamento en Venta, PAULO VI II ETAPA   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 580000000,
+    "area_m2": 89.0,
+    "precio_m2": 6516853,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-3-habitaciones-2-banos-2-garajes/MC7222695",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 580000000,
+    "precio_actual": 580000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 580000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 89.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-7203342",
+    "titulo": "Apartamento en Venta, SALITRE GRECO   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 630000000,
+    "area_m2": 82.0,
+    "precio_m2": 7682926,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-el-salitre-3-habitaciones-2-banos-1-garajes/MC7203342",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 630000000,
+    "precio_actual": 630000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 630000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 82.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-7153191",
+    "titulo": "Apartamento en Venta, EL QUIRINAL   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 650000000,
+    "area_m2": 114.0,
+    "precio_m2": 5701754,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-pablo-vi-norte-3-habitaciones-2-banos-1-garajes/MC7153191",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 650000000,
+    "precio_actual": 650000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 650000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 114.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-3111641",
+    "titulo": "Apartamento en Venta, PABLO VI I ETAPA   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 485000000,
+    "area_m2": 130.0,
+    "precio_m2": 3730769,
+    "habitaciones": 4,
+    "banos": 2,
+    "parqueaderos": 0,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-paulo-vi-4-habitaciones-2-banos/MC3111641",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 485000000,
+    "precio_actual": 485000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 485000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 130.0,
+      "habitaciones": 4,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-6722924",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 650000000,
+    "area_m2": 74.0,
+    "precio_m2": 8783783,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-2-banos-2-garajes/MC6722924",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 650000000,
+    "precio_actual": 650000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 650000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 74.0,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-7050075",
+    "titulo": "Apartamento en Venta, NICOLAS DE FEDERMAN   Nicolás de Federmán, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 550000000,
+    "area_m2": 66.3,
+    "precio_m2": 8295625,
+    "habitaciones": 2,
+    "banos": 2,
+    "parqueaderos": 1,
+    "lat": null,
+    "lon": null,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-2-habitaciones-2-banos-1-garajes/MC7050075",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 550000000,
+    "precio_actual": 550000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 550000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 66.3,
+      "habitaciones": 2,
+      "banos": 2,
+      "coordenadas": null
+    },
+    "posible_republicacion": false
+  },
+  {
+    "portal": "Metrocuadrado",
+    "zona": "salitre",
+    "id_inmueble": "MC-771-M6340676",
+    "titulo": "Apartamento en Venta, Nicolas De Federman, Bogotá D.C.",
+    "barrio": "Salitre",
+    "precio": 730000000,
+    "area_m2": 115.0,
+    "precio_m2": 6347826,
+    "habitaciones": 3,
+    "banos": 2,
+    "parqueaderos": 2,
+    "lat": 4.65065,
+    "lon": -74.08313,
+    "validado_poligono": false,
+    "url": "https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-nicolas-de-federman-3-habitaciones-2-banos-2-garajes/771-M6340676",
+    "fecha_primera_deteccion": "2026-11-30",
+    "fecha_ultima_deteccion": "2026-11-30",
+    "fecha_salida": null,
+    "precio_inicial": 730000000,
+    "precio_actual": 730000000,
+    "variacion_pct": 0.0,
+    "dias_en_mercado": 0,
+    "estado": "revisar_atipico",
+    "activo_en_corte": true,
+    "historial_precios": [
+      {
+        "fecha": "2026-11-30",
+        "precio": 730000000
+      }
+    ],
+    "huella_inmueble": {
+      "zona": "salitre",
+      "area_m2": 115.0,
+      "habitaciones": 3,
+      "banos": 2,
+      "coordenadas": [
+        4.6506,
+        -74.0831
       ]
     },
     "posible_republicacion": false

@@ -1,7 +1,7 @@
 ---
 tipo: ficha-de-decision-inmobiliaria
 zona: salitre
-fecha_corte: 2026-11-27
+fecha_corte: 2026-11-30
 fecha_objetivo_publicacion: 2027-02-27
 estado_captura: sin_datos_confiables
 comparables_directos: 0
@@ -10,7 +10,7 @@ mediana_comparable_m2: 0
 
 # Decisión de venta — Salitre
 
-**Horizonte inicial:** 2027-02-27 (92 días desde el corte 2026-11-27).
+**Horizonte inicial:** 2027-02-27 (89 días desde el corte 2026-11-30).
 
 ## Perfil del apartamento
 
@@ -24,7 +24,7 @@ mediana_comparable_m2: 0
 
 ## Calidad y vigencia de la información
 
-**Calidad del corte 2026-11-27:** ningún portal entregó datos confiables y todavía no hay capturas históricas válidas para esta zona.
+**Calidad del corte 2026-11-30:** ningún portal entregó datos confiables y todavía no hay capturas históricas válidas para esta zona.
 
 Últimos comparables validados conocidos (pueden haber cambiado o salido). El DOM se cuenta desde la primera detección del radar y no equivale necesariamente a la publicación original. Las desapariciones no confirman una venta.
 
