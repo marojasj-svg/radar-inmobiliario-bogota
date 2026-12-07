@@ -1,9 +1,9 @@
 {
-  "mes": "2026-11",
+  "mes": "2026-12",
   "creditos_reservados_por_zona": {
-    "rincon": 150,
-    "mirandela": 145,
-    "salitre": 93
+    "rincon": 72,
+    "mirandela": 25,
+    "salitre": 12
   },
-  "creditos_reservados": 388
+  "creditos_reservados": 109
 }

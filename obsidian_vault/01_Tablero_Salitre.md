@@ -2,7 +2,7 @@
 tipo: tablero-inmobiliario
 zona: salitre
 estado_poligono: aproximado_v1
-fecha_actualizacion: 2026-11-30
+fecha_actualizacion: 2026-12-07
 estado_captura: sin_datos_confiables
 portales_confiables: []
 oferta_activa_valida: 4
@@ -13,7 +13,7 @@ mediana_precio_m2: 6613860
 # Radar de Salitre — Bogotá
 
 Polígono en **aproximado_v1**. Los indicadores geográficos deben interpretarse con esa calibración.
-**Captura 2026-11-30:** Fincaraiz: 47 anuncios (no confiable); Metrocuadrado: 82 anuncios (no confiable)
+**Captura 2026-12-07:** Fincaraiz: 47 anuncios (no confiable); Metrocuadrado: 81 anuncios (no confiable)
 La captura actual no es confiable; las cifras de oferta y medianas conservan el último histórico validado y pueden estar desactualizadas.
 
 ## Dinámica de zona

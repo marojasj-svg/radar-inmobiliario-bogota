@@ -1,16 +1,16 @@
 ---
 tipo: ficha-de-decision-inmobiliaria
 zona: rincon
-fecha_corte: 2026-11-30
+fecha_corte: 2026-12-07
 fecha_objetivo_publicacion: 2027-02-27
 estado_captura: sin_datos_confiables
-comparables_directos: 8
-mediana_comparable_m2: 5181370
+comparables_directos: 13
+mediana_comparable_m2: 5249343
 ---
 
 # Decisión de venta — Rincón
 
-**Horizonte inicial:** 2027-02-27 (89 días desde el corte 2026-11-30).
+**Horizonte inicial:** 2027-02-27 (82 días desde el corte 2026-12-07).
 
 ## Perfil del apartamento
 
@@ -24,7 +24,7 @@ mediana_comparable_m2: 5181370
 
 ## Calidad y vigencia de la información
 
-**Calidad del corte 2026-11-30:** ningún portal entregó datos confiables. Se muestran solo los últimos comparables históricos validados; última captura confiable: 2026-11-27 (FincaRaíz).
+**Calidad del corte 2026-12-07:** ningún portal entregó datos confiables. Se muestran solo los últimos comparables históricos validados; última captura confiable: 2026-12-07 (FincaRaíz).
 
 Últimos comparables validados conocidos (pueden haber cambiado o salido). El DOM se cuenta desde la primera detección del radar y no equivale necesariamente a la publicación original. Las desapariciones no confirman una venta.
 
@@ -35,9 +35,14 @@ Criterios: misma cantidad de habitaciones y baños; área dentro de ±15% del ap
 | ID | Portal | Barrio | Área m² | Hab./baños | Parqueaderos | Precio publicado | Precio/m² | Días desde última detección |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | [MC-4058-M5443845](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-balcones-de-oriente-3-habitaciones-2-banos-1-garajes/4058-M5443845) | Metrocuadrado | Rincon | 52.0 | 3 / 2 | 1 | $ 230.000.000 | $ 4.423.076 | 0 |
-| [MC-19256-M7176586](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-las-orquideas-3-habitaciones-2-banos-1-garajes/19256-M7176586) | Metrocuadrado | Rincon | 55.0 | 3 / 2 | 1 | $ 285.000.000 | $ 5.181.818 | 0 |
+| [MC-19256-M7176586](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-las-orquideas-3-habitaciones-2-banos-1-garajes/19256-M7176586) | Metrocuadrado | Rincon | 55.0 | 3 / 2 | 1 | $ 285.000.000 | $ 5.181.818 | 7 |
 | [MC-16305-M7143037](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-toberin-3-habitaciones-2-banos-1-garajes/16305-M7143037) | Metrocuadrado | Rincon | 55.0 | 3 / 2 | 1 | $ 270.000.000 | $ 4.909.090 | 0 |
 | [MC-16305-M7100179](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-estrella-del-norte-3-habitaciones-2-banos-1-garajes/16305-M7100179) | Metrocuadrado | Rincon | 56.0 | 3 / 2 | 1 | $ 320.000.000 | $ 5.714.285 | 0 |
+| [MC-23754-M7156562](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-estrella-del-norte-3-habitaciones-2-banos-1-garajes/23754-M7156562) | Metrocuadrado | Rincon | 50.0 | 3 / 2 | 1 | $ 299.000.000 | $ 5.980.000 | 0 |
+| [MC-4058-M7222447](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-balcones-de-oriente-3-habitaciones-2-banos-1-garajes/4058-M7222447) | Metrocuadrado | Rincon | 50.0 | 3 / 2 | 1 | $ 280.000.000 | $ 5.600.000 | 0 |
+| [MC-44-M7255715](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-estrella-del-norte-3-habitaciones-2-banos-1-garajes/44-M7255715) | Metrocuadrado | Rincon | 58.0 | 3 / 2 | 1 | $ 370.000.000 | $ 6.379.310 | 0 |
+| [MC-5027-M7272698](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-la-pradera-norte-3-habitaciones-2-banos-1-garajes/5027-M7272698) | Metrocuadrado | Rincon | 48.0 | 3 / 2 | 1 | $ 295.000.000 | $ 6.145.833 | 0 |
+| [MC-44-M7191256](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-jardines-del-norte-3-habitaciones-2-banos-1-garajes/44-M7191256) | Metrocuadrado | Rincon | 59.0 | 3 / 2 | 1 | $ 370.000.000 | $ 6.271.186 | 0 |
 | [MC-23482-M7090439](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-estrella-del-norte-3-habitaciones-2-banos-1-garajes/23482-M7090439) | Metrocuadrado | Rincon | 60.0 | 3 / 2 | 1 | $ 312.000.000 | $ 5.200.000 | 0 |
 | [MC-3774-M6635163](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-estrella-del-norte-3-habitaciones-2-banos-1-garajes/3774-M6635163) | Metrocuadrado | Rincon | 60.0 | 3 / 2 | 1 | $ 310.000.000 | $ 5.166.666 | 0 |
 | [MC-23854-M7020443](https://www.metrocuadrado.com/inmueble/venta-apartamento-bogota-la-reserva-del-palmar-3-habitaciones-2-banos-1-garajes/23854-M7020443) | Metrocuadrado | Rincon | 60.8 | 3 / 2 | 1 | $ 315.000.000 | $ 5.180.921 | 0 |
@@ -45,9 +50,9 @@ Criterios: misma cantidad de habitaciones y baños; área dentro de ±15% del ap
 
 ## Referencia de precio
 
-- **Comparables directos disponibles:** 8.
-- **Mediana observada de anuncios comparables:** $ 5.181.370 COP/m².
-- **Valor mecánico por área propia:** $ 277.047.827 COP; sirve como referencia estadística, no como avalúo.
+- **Comparables directos disponibles:** 13.
+- **Mediana observada de anuncios comparables:** $ 5.249.343 COP/m².
+- **Valor mecánico por área propia:** $ 280.682.370 COP; sirve como referencia estadística, no como avalúo.
 - **Precio recomendado:** pendiente. No hay captura confiable actual; no usar el histórico como si fuera oferta vigente.
 
 ## Evolución del mercado por corte
