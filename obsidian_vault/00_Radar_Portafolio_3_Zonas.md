@@ -1,6 +1,6 @@
 ---
 tipo: radar-portafolio
-fecha_actualizacion: 2026-12-21
+fecha_actualizacion: 2026-12-28
 zonas: 3
 ---
 
@@ -8,8 +8,8 @@ zonas: 3
 
 | Zona | Estado del polígono | Captura | Oferta activa válida | Posibles ventas acumuladas | Tasa de absorción | DOM promedio de salida | Mediana activa COP/m² | Mediana cierre estimado (-5%) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Rincón | calibrado | parcial | 170 | 19 | 2.3% | 9.578947368421053 días | $ 5.700.280 | $ 4.959.559 |
-| Mirandela | aproximado_v1 | parcial | 36 | 11 | 4.01% | 7.090909090909091 días | $ 5.410.493 | $ 5.061.475 |
+| Rincón | calibrado | parcial | 171 | 23 | 2.76% | 10.91304347826087 días | $ 5.660.377 | $ 5.000.000 |
+| Mirandela | aproximado_v1 | parcial | 36 | 11 | 3.89% | 10.545454545454545 días | $ 5.388.888 | $ 4.820.896 |
 | Salitre | aproximado_v1 | sin_datos_confiables | 4 | 0 | 0.0% | 0 días | $ 6.613.860 | $ 0 |
 
 ## Fichas de decisión de venta
@@ -24,8 +24,8 @@ Compara cortes confiables separados entre 5 y 14 días y limita la comparación 
 
 | Zona | Corte base → último confiable | Oferta válida | Mediana COP/m² | Anuncios nuevos | Precios bajaron / subieron | Desaparecidos* |
 |---|---|---:|---:|---:|---:|---:|
-| Rincón | 2026-12-14 → 2026-12-21 | 62 → 62 (+0) | $ 5.885.918 → $ 5.920.708 (+0.6%) | 10 | 0 / 0 | 10 |
-| Mirandela | 2026-12-14 → 2026-12-21 | 16 → 15 (-1) | $ 5.234.246 → $ 5.140.625 (-1.8%) | 7 | 2 / 0 | 8 |
+| Rincón | 2026-12-21 → 2026-12-28 | 62 → 61 (-1) | $ 5.920.708 → $ 5.925.925 (+0.1%) | 5 | 0 / 0 | 6 |
+| Mirandela | 2026-12-21 → 2026-12-28 | 15 → 16 (+1) | $ 5.140.625 → $ 5.136.979 (-0.1%) | 6 | 0 / 0 | 5 |
 | Salitre | Sin dos cortes confiables separados entre 5 y 14 días | - | - | - | - | - |
 
 *Los desaparecidos solo cuentan con captura confiable en ambos cortes; pueden haberse retirado, republicado o vendido.

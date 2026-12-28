@@ -2,27 +2,27 @@
 tipo: tablero-inmobiliario
 zona: rincon
 estado_poligono: calibrado
-fecha_actualizacion: 2026-12-21
+fecha_actualizacion: 2026-12-28
 estado_captura: parcial
 portales_confiables: ["Fincaraiz"]
-oferta_activa_valida: 170
-posibles_ventas: 19
-mediana_precio_m2: 5700279
+oferta_activa_valida: 171
+posibles_ventas: 23
+mediana_precio_m2: 5660377
 ---
 
 # Radar de Rincón — Bogotá
 
 Polígono en **calibrado**. Los indicadores geográficos deben interpretarse con esa calibración.
-**Captura 2026-12-21:** Fincaraiz: 145 anuncios (confiable); Metrocuadrado: 205 anuncios (no confiable)
+**Captura 2026-12-28:** Fincaraiz: 145 anuncios (confiable); Metrocuadrado: 199 anuncios (no confiable)
 
 ## Dinámica de zona
 
-- Oferta activa válida: **170**
-- Posibles ventas acumuladas: **19**
-- Tasa de absorción observada: **2.3%**
-- DOM promedio de salida: **9.578947368421053 días**
-- Mediana activa: **$ 5.700.280 COP/m²**
-- Mediana de cierre estimado (-5%): **$ 4.959.559 COP/m²**
+- Oferta activa válida: **171**
+- Posibles ventas acumuladas: **23**
+- Tasa de absorción observada: **2.76%**
+- DOM promedio de salida: **10.91304347826087 días**
+- Mediana activa: **$ 5.660.377 COP/m²**
+- Mediana de cierre estimado (-5%): **$ 5.000.000 COP/m²**
 
 ## Posibles ventas y cierres estimados
 
@@ -42,50 +42,52 @@ Polígono en **calibrado**. Los indicadores geográficos deben interpretarse con
 | FR-194444488 | Fincaraiz | Rincon | 55.0 | 3/2 | 1 | $ 285.000.000 | $ 270.750.000 | $ 4.922.727 | -12.6% | Estimación orientativa |
 | FR-194440047 | Fincaraiz | Rincon | 55.0 | 3/2 | 4 | $ 270.000.000 | $ 256.500.000 | $ 4.663.636 | -17.2% | Estimación orientativa |
 | FR-194317416 | Fincaraiz | Rincon | 42.0 | 2/1 | 18 | $ 295.000.000 | $ 280.250.000 | $ 6.672.619 | 17.06% | Estimación orientativa |
-| FR-194651142 | Fincaraiz | Rincon | 68.0 | 2/2 | 18 | $ 355.000.000 | $ 337.250.000 | $ 4.959.559 | -12.99% | Estimación orientativa |
+| FR-194496074 | Fincaraiz | Rincon | 51.0 | 3/1 | 25 | $ 290.000.000 | $ 275.500.000 | $ 5.401.961 | -4.57% | Estimación orientativa |
 | FR-194662730 | Fincaraiz | Rincon | 60.0 | 3/2 | 4 | $ 300.000.000 | $ 285.000.000 | $ 4.750.000 | -15.66% | Estimación orientativa |
 | FR-194150527 | Fincaraiz | Las orquideas | 57.0 | 2/2 | 0 | $ 380.000.000 | $ 361.000.000 | $ 6.333.333 | 11.63% | Estimación orientativa |
+| FR-194469191 | Fincaraiz | Rincon | 87.0 | 4/2 | 24 | $ 365.000.000 | $ 346.750.000 | $ 3.985.632 | -29.59% | Estimación orientativa |
 | FR-194392256 | Fincaraiz | Rincon | 55.0 | 3/2 | 11 | $ 270.000.000 | $ 256.500.000 | $ 4.663.636 | -17.8% | Estimación orientativa |
 | FR-194665676 | Fincaraiz | Rincon | 55.0 | 3/2 | 0 | $ 270.000.000 | $ 256.500.000 | $ 4.663.636 | -17.2% | Estimación orientativa |
+| FR-194030691 | Fincaraiz | Rincon | 57.0 | 3/1 | 24 | $ 300.000.000 | $ 285.000.000 | $ 5.000.000 | -11.67% | Estimación orientativa |
+| FR-194711985 | Fincaraiz | Rincon | 57.0 | 3/2 | 14 | $ 300.000.000 | $ 285.000.000 | $ 5.000.000 | -11.67% | Estimación orientativa |
+| FR-194752502 | Fincaraiz | Rincon | 61.0 | 2/1 | 0 | $ 310.000.000 | $ 294.500.000 | $ 4.827.869 | -14.71% | Estimación orientativa |
 
 ## Comparables directos del apartamento propio (50–62 m², 3 habitaciones)
 
 | ID | Portal | Área | Precio | Precio/m² | DOM | Baños |
 |---|---|---:|---:|---:|---:|---:|
-| FR-194531373 | Fincaraiz | 60.0 | $ 310.000.000 | $ 5.166.666 | 25 | 2 |
-| FR-194414312 | Fincaraiz | 51.0 | $ 299.000.000 | $ 5.862.745 | 25 | 2 |
-| FR-194064682 | Fincaraiz | 54.0 | $ 320.000.000 | $ 5.925.925 | 25 | 2 |
-| FR-194412138 | Fincaraiz | 56.0 | $ 375.000.000 | $ 6.696.428 | 25 | 2 |
-| FR-193737508 | Fincaraiz | 54.0 | $ 225.000.000 | $ 4.166.666 | 25 | 1 |
-| FR-194221057 | Fincaraiz | 60.0 | $ 315.000.000 | $ 5.250.000 | 25 | 2 |
-| FR-194496074 | Fincaraiz | 51.0 | $ 290.000.000 | $ 5.686.274 | 25 | 1 |
-| FR-193573749 | Fincaraiz | 56.0 | $ 399.000.000 | $ 7.125.000 | 24 | 1 |
-| FR-194030691 | Fincaraiz | 57.0 | $ 300.000.000 | $ 5.263.157 | 24 | 1 |
-| MC-4058-M7198843 | Metrocuadrado | 50.0 | $ 280.000.000 | $ 5.600.000 | 21 | 2 |
-| MC-16305-M7100179 | Metrocuadrado | 56.0 | $ 320.000.000 | $ 5.714.285 | 21 | 2 |
-| MC-359-M6011817 | Metrocuadrado | 53.0 | $ 280.000.000 | $ 5.283.018 | 25 | 1 |
+| FR-194531373 | Fincaraiz | 60.0 | $ 310.000.000 | $ 5.166.666 | 32 | 2 |
+| FR-194414312 | Fincaraiz | 51.0 | $ 299.000.000 | $ 5.862.745 | 32 | 2 |
+| FR-194064682 | Fincaraiz | 54.0 | $ 320.000.000 | $ 5.925.925 | 32 | 2 |
+| FR-194412138 | Fincaraiz | 56.0 | $ 375.000.000 | $ 6.696.428 | 32 | 2 |
+| FR-193737508 | Fincaraiz | 54.0 | $ 225.000.000 | $ 4.166.666 | 32 | 1 |
+| FR-194221057 | Fincaraiz | 60.0 | $ 315.000.000 | $ 5.250.000 | 32 | 2 |
+| FR-192790520 | Fincaraiz | 53.0 | $ 280.000.000 | $ 5.283.018 | 32 | 1 |
+| FR-193573749 | Fincaraiz | 56.0 | $ 399.000.000 | $ 7.125.000 | 31 | 1 |
+| MC-4058-M7198843 | Metrocuadrado | 50.0 | $ 280.000.000 | $ 5.600.000 | 28 | 2 |
+| MC-16305-M7100179 | Metrocuadrado | 56.0 | $ 320.000.000 | $ 5.714.285 | 28 | 2 |
+| MC-359-M6011817 | Metrocuadrado | 53.0 | $ 280.000.000 | $ 5.283.018 | 32 | 1 |
 | MC-19256-M7176586 | Metrocuadrado | 55.0 | $ 285.000.000 | $ 5.181.818 | 0 | 2 |
-| MC-23854-M7020443 | Metrocuadrado | 60.8 | $ 315.000.000 | $ 5.180.921 | 21 | 2 |
+| MC-23854-M7020443 | Metrocuadrado | 60.8 | $ 315.000.000 | $ 5.180.921 | 28 | 2 |
 | MC-20262-M7136030 | Metrocuadrado | 55.0 | $ 325.000.000 | $ 5.909.090 | 7 | 1 |
-| MC-2510-M6525071 | Metrocuadrado | 56.5 | $ 399.000.000 | $ 7.063.197 | 21 | 1 |
-| MC-2648-M6863910 | Metrocuadrado | 61.0 | $ 320.000.000 | $ 5.249.343 | 21 | 2 |
-| MC-4058-M5443845 | Metrocuadrado | 52.0 | $ 230.000.000 | $ 4.423.076 | 21 | 2 |
+| MC-2510-M6525071 | Metrocuadrado | 56.5 | $ 399.000.000 | $ 7.063.197 | 28 | 1 |
+| MC-2648-M6863910 | Metrocuadrado | 61.0 | $ 320.000.000 | $ 5.249.343 | 28 | 2 |
+| MC-4058-M5443845 | Metrocuadrado | 52.0 | $ 230.000.000 | $ 4.423.076 | 28 | 2 |
 | MC-16305-M7143037 | Metrocuadrado | 55.0 | $ 270.000.000 | $ 4.909.090 | 7 | 2 |
 | MC-3774-M6635163 | Metrocuadrado | 60.0 | $ 270.000.000 | $ 4.500.000 | 14 | 2 |
 | MC-23482-M7090439 | Metrocuadrado | 60.0 | $ 312.000.000 | $ 5.200.000 | 7 | 2 |
-| MC-18948-M7169267 | Metrocuadrado | 61.0 | $ 345.000.000 | $ 5.655.737 | 21 | 1 |
-| FR-194711985 | Fincaraiz | 57.0 | $ 300.000.000 | $ 5.263.157 | 14 | 2 |
-| MC-4058-M7222447 | Metrocuadrado | 50.0 | $ 280.000.000 | $ 5.600.000 | 14 | 2 |
-| MC-44-M7191256 | Metrocuadrado | 59.0 | $ 370.000.000 | $ 6.271.186 | 14 | 2 |
-| MC-23754-M7156562 | Metrocuadrado | 50.0 | $ 299.000.000 | $ 5.980.000 | 14 | 2 |
-| MC-4058-M5112156 | Metrocuadrado | 62.0 | $ 255.000.000 | $ 4.112.903 | 14 | 2 |
-| MC-44-M7255715 | Metrocuadrado | 58.0 | $ 370.000.000 | $ 6.379.310 | 14 | 2 |
-| MC-4058-M5977405 | Metrocuadrado | 53.0 | $ 196.000.000 | $ 3.698.113 | 14 | 1 |
-| FR-194735147 | Fincaraiz | 60.0 | $ 300.000.000 | $ 5.000.000 | 7 | 2 |
-| FR-194472632 | Fincaraiz | 60.0 | $ 370.000.000 | $ 6.166.666 | 0 | 2 |
-| FR-194755056 | Fincaraiz | 57.0 | $ 370.000.000 | $ 6.491.228 | 0 | 2 |
-| FR-194753825 | Fincaraiz | 57.0 | $ 370.000.000 | $ 6.491.228 | 0 | 2 |
-| MC-603-M7291112 | Metrocuadrado | 57.0 | $ 370.000.000 | $ 6.491.228 | 0 | 2 |
+| MC-18948-M7169267 | Metrocuadrado | 61.0 | $ 345.000.000 | $ 5.655.737 | 28 | 1 |
+| MC-4058-M7222447 | Metrocuadrado | 50.0 | $ 280.000.000 | $ 5.600.000 | 21 | 2 |
+| MC-44-M7191256 | Metrocuadrado | 59.0 | $ 370.000.000 | $ 6.271.186 | 21 | 2 |
+| MC-23754-M7156562 | Metrocuadrado | 50.0 | $ 299.000.000 | $ 5.980.000 | 21 | 2 |
+| MC-4058-M5112156 | Metrocuadrado | 62.0 | $ 255.000.000 | $ 4.112.903 | 21 | 2 |
+| MC-44-M7255715 | Metrocuadrado | 58.0 | $ 370.000.000 | $ 6.379.310 | 21 | 2 |
+| MC-4058-M5977405 | Metrocuadrado | 53.0 | $ 196.000.000 | $ 3.698.113 | 21 | 1 |
+| FR-194735147 | Fincaraiz | 60.0 | $ 300.000.000 | $ 5.000.000 | 14 | 2 |
+| FR-194472632 | Fincaraiz | 60.0 | $ 370.000.000 | $ 6.166.666 | 7 | 2 |
+| FR-194755056 | Fincaraiz | 57.0 | $ 370.000.000 | $ 6.491.228 | 7 | 2 |
+| FR-194753825 | Fincaraiz | 57.0 | $ 370.000.000 | $ 6.491.228 | 7 | 2 |
+| MC-603-M7291112 | Metrocuadrado | 57.0 | $ 370.000.000 | $ 6.491.228 | 7 | 2 |
 
 ## Fichas de decisión de venta
 

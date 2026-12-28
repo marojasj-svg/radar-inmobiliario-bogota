@@ -1,6 +1,6 @@
 ---
 tipo: reglas-radar
-fecha_actualizacion: 2026-12-21
+fecha_actualizacion: 2026-12-28
 descuento_cierre_base_pct: 5
 rango_cierre_pct: [3, 7]
 tolerancia_area_m2: 2
